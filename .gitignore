@@ -1,0 +1,8 @@
+.env
+.env.txt
+tock.env.txt
+long_lived_token.txt
+threads_user_id.txt
+venv/
+__pycache__/
+.DS_Store
