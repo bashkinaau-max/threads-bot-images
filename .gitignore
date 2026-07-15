@@ -3,6 +3,7 @@
 tock.env.txt
 long_lived_token.txt
 threads_user_id.txt
+.github_token
 venv/
 __pycache__/
 .DS_Store
